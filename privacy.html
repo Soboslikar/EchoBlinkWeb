@@ -56,18 +56,18 @@
     <section class="privacy-section">
         <div class="container privacy-container">
             <h1>Privacy Policy for EchoBlink</h1>
-            <p><strong>Effective Date:</strong> June 14, 2026</p>
+            <p><strong>Effective Date:</strong> November 21, 2026</p>
             <p>Welcome to EchoBlink. Your privacy is critically important to us. This Privacy Policy explains how EchoBlink ("we", "us", or "our") collects, uses, and protects your information when you use our mobile application.</p>
             <p>EchoBlink is designed to function primarily as an offline, peer-to-peer communication tool. We prioritize your privacy by keeping data local to your device whenever possible.</p>
 
             <h2>1. Information We Collect and How We Use It</h2>
-            <p>To provide our core features (SOS Alerts, Megaphone Broadcasts, and Flyer Distribution), EchoBlink requires certain device permissions. However, <strong>we do not collect, store on external servers, or sell your personal data.</strong></p>
+            <p>To provide our core features (SOS Alerts, Megaphone Broadcasts, and Flyer Distribution), EchoBlink requires certain device permissions. However, <strong>your messages, profile, and contacts stay on your device, and we do not sell your personal data.</strong> Only the small anonymous technical data described in section d) is sent to Firebase.</p>
 
-            <h3>a) Location Data (Background Location)</h3>
+            <h3>a) Location Data</h3>
             <ul>
-                <li><strong>Why we need it:</strong> EchoBlink uses Bluetooth Low Energy (BLE) to detect nearby users and transmit messages (SOS, flyers, mega-phone alerts) completely offline. Android requires Location permissions to scan for BLE devices in the background.</li>
-                <li><strong>How we use it:</strong> Location data is <strong>only</strong> used locally on your device to enable Bluetooth scanning and discovering nearby users.</li>
-                <li><strong>Data Storage:</strong> We <strong>do not</strong> track, log, or upload your physical GPS coordinates to any central server.</li>
+                <li><strong>Why we need it:</strong> EchoBlink uses Bluetooth Low Energy (BLE) to detect nearby users and transmit messages (SOS, flyers, mega-phone alerts) completely offline. On older versions of Android (11 and below), the system requires location to be switched on for this.</li>
+                <li><strong>How we use it:</strong> When you meet another user, the app may save a single point of your location as the meeting place in your &ldquo;Encounter History&rdquo;. It gets the location while the app is open; in the background it does not start GPS, it only uses a fresh location that the device already has, if the operating system allows it.</li>
+                <li><strong>Data Storage:</strong> These points stay <strong>only</strong> on your device. We do not send them to any server, share them, or track your movements. You can delete them in the encounter history or by uninstalling the app.</li>
             </ul>
 
             <h3>b) Bluetooth and Nearby Devices</h3>
@@ -82,10 +82,25 @@
                 <li><strong>How we use it:</strong> This data is stored locally on your device and is only broadcasted to nearby EchoBlink users via Bluetooth when you explicitly allow it.</li>
             </ul>
 
-            <h3>d) Telemetry Data (Business Pro Flyers)</h3>
+            <h3>d) Anonymous Technical Data (Firebase)</h3>
             <ul>
-                <li><strong>What is it:</strong> If you interact with a "Business Pro" flyer, the app may anonymously log the view count.</li>
-                <li><strong>How we use it:</strong> This minimal telemetry (view counts) is synced to a database strictly to provide business users with accurate statistics on flyer engagement. No personal identifiers are linked to these views.</li>
+                <li><strong>What we send:</strong> (1) a view counter for flyers and Megaphone messages (a number only, no personal data); (2) a security alert if the app is run in an unauthorized, modified copy: phone model and version, language, app version, and a random-looking device identifier that the app calculates itself (this is not your phone number, IMEI, or advertising ID); (3) a record of attempts to access protected developer functions (device identifier, time, and whether the attempt succeeded).</li>
+                <li><strong>How we use it:</strong> View counters give business users statistics, and security records are used only to protect the app from misuse. The data is stored in Google's Firebase database. We do not use it for ads or profiling.</li>
+            </ul>
+
+            <h3>e) Microphone and Calls</h3>
+            <ul>
+                <li><strong>How we use it:</strong> EchoBlink calls use the microphone only during a call. The audio is encrypted and sent directly between the two phones; it is not recorded and not sent to a server.</li>
+            </ul>
+
+            <h3>f) Language Model Download</h3>
+            <ul>
+                <li><strong>How we use it:</strong> For smart text matching, the app may download a small language model from GitHub. As with any web server, GitHub sees your phone's IP address. We receive no data about you in the process.</li>
+            </ul>
+
+            <h3>g) Karma and a File in the Documents Folder</h3>
+            <ul>
+                <li><strong>How we use it:</strong> Karma points (a temporary restriction for users reported by others) are also saved in a hidden file in the Documents folder on your phone, so that they cannot be bypassed by reinstalling the app. The file contains only a device identifier and the points.</li>
             </ul>
 
             <h2>2. Data Storage and Security</h2>
@@ -103,7 +118,7 @@
             <p>EchoBlink will <strong>never display pop-up ads from third parties</strong>. Your use of the app is not "a product" being sold to advertisers.</p>
             <p>Our model is built on fairness:</p>
             <ul>
-                <li>Your first <strong>50 private messages</strong> are completely free &ndash; because why would you pay before you even have someone to talk to?</li>
+                <li><strong>Private messages</strong> between users are completely free.</li>
                 <li><strong>Megaphone broadcasts</strong> come with <strong>15 free credits</strong> so you can try the feature without any obligation.</li>
                 <li>If the app becomes useful to you, you can support its continued development with a one-time purchase exclusively via the <strong>Google Play</strong> store.</li>
                 <li><strong>SOS alerts are free forever</strong> for all users. Emergency situations will never be gated behind a paywall.</li>
@@ -113,7 +128,7 @@
             <p>All financial transactions and in-app purchases are processed exclusively via the Google Play Billing service. We do not collect, store, or have access to your credit card or bank account information.</p>
 
             <h2>3. Third-Party Services</h2>
-            <p>EchoBlink may utilize third-party services (such as Google ML Kit for on-device translation or Firebase for anonymous telemetry). These services have their own privacy policies:</p>
+            <p>EchoBlink uses third-party services: Google ML Kit (on-device translation), Firebase (anonymous technical data from section 1d), and GitHub (language model download). These services have their own privacy policies:</p>
             <ul>
                 <li><a href="https://policies.google.com/privacy" target="_blank" style="color: #00FFCC;">Google Privacy Policy</a></li>
             </ul>
@@ -122,13 +137,14 @@
             <p>EchoBlink is not intended for individuals under the age of 18. We do not knowingly collect personally identifiable information from minors. If you are under 18, please do not use this application.</p>
 
             <h2>4b. Child Safety and CSAM Policy</h2>
-            <p>EchoBlink has a zero-tolerance policy against Child Sexual Abuse Material (CSAM) and the exploitation of children. Any users found to be sharing, promoting, or engaging with such content will be immediately and permanently banned from the platform, and their details will be reported to the appropriate law enforcement authorities.</p>
+            <p>EchoBlink has a zero-tolerance policy against Child Sexual Abuse Material (CSAM) and the exploitation of children. Such content is prohibited. You can block and report users inside the app, and reported users receive penalty points that temporarily restrict their use of the app. Because EchoBlink does not store user data or content on a server, we cannot review content, but we forward any report of child abuse that reaches us to the appropriate authorities in accordance with the law. Child safety contact: <strong>echoblink.app@gmail.com</strong></p>
+            <p>Sending unlawful, harassing, or abusive content to other users is prohibited. Anyone who does so may be blocked and reported.</p>
 
             <h2>5. Changes to This Privacy Policy</h2>
             <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Effective Date" at the top.</p>
 
             <h2>6. Data Deletion Rights</h2>
-            <p>Because EchoBlink stores your data locally on your device, uninstalling the application automatically deletes all your data. If you have interacted with Business Pro flyers and wish to have anonymous view logs deleted, you can send a request to <strong>echoblink.app@gmail.com</strong> and your data will be removed within 30 days.</p>
+            <p>Because EchoBlink stores your data locally on your device, uninstalling the application automatically deletes all your data. If you wish to have anonymous flyer view logs or Firebase records linked to your device identifier deleted, you can send a request to <strong>echoblink.app@gmail.com</strong> and your data will be removed within 30 days.</p>
 
             <h2>7. Contact Us</h2>
             <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <strong>echoblink.app@gmail.com</strong></p>

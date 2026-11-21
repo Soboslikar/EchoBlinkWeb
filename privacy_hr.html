@@ -56,18 +56,18 @@
     <section class="privacy-section">
         <div class="container privacy-container">
             <h1>Pravila privatnosti za EchoBlink</h1>
-            <p><strong>Datum stupanja na snagu:</strong> 14. lipnja 2026.</p>
+            <p><strong>Datum stupanja na snagu:</strong> 21. studenoga 2026.</p>
             <p>Dobrodošli u EchoBlink. Vaša privatnost nam je od iznimne važnosti. Ova Pravila privatnosti objašnjavaju kako EchoBlink ("mi", "nas" ili "naš") prikuplja, koristi i štiti vaše podatke kada koristite našu mobilnu aplikaciju.</p>
             <p>EchoBlink je dizajniran da funkcionira prvenstveno kao offline, peer-to-peer komunikacijski alat. Prioritet nam je vaša privatnost držeći podatke lokalno na vašem uređaju kad god je to moguće.</p>
 
             <h2>1. Podaci koje prikupljamo i kako ih koristimo</h2>
-            <p>Za pružanje naših ključnih značajki (SOS upozorenja, Megafon emitiranja i distribucija letaka), EchoBlink zahtijeva određena dopuštenja na uređaju. Međutim, <strong>mi ne prikupljamo, ne pohranjujemo na vanjskim poslužiteljima niti prodajemo vaše osobne podatke.</strong></p>
+            <p>Za pružanje naših ključnih značajki (SOS upozorenja, Megafon emitiranja i distribucija letaka), EchoBlink zahtijeva određena dopuštenja na uređaju. Međutim, <strong>vaše poruke, profil i kontakti ostaju na vašem uređaju, a mi ne prodajemo vaše osobne podatke.</strong> Samo mali anonimni tehnički podaci opisani u točki d) šalju se u Firebase.</p>
 
-            <h3>a) Podaci o lokaciji (Lokacija u pozadini)</h3>
+            <h3>a) Podaci o lokaciji</h3>
             <ul>
-                <li><strong>Zašto nam to treba:</strong> EchoBlink koristi Bluetooth Low Energy (BLE) za otkrivanje korisnika u blizini i potpuno offline prijenos poruka (SOS, letci, megafon upozorenja). Android zahtijeva dopuštenje za lokaciju kako bi skenirao BLE uređaje u pozadini.</li>
-                <li><strong>Kako to koristimo:</strong> Podaci o lokaciji koriste se <strong>isključivo</strong> lokalno na vašem uređaju kako bi se omogućilo skeniranje Bluetoothom i otkrivanje korisnika u blizini.</li>
-                <li><strong>Pohrana podataka:</strong> Mi <strong>ne</strong> pratimo, ne bilježimo i ne prenosimo vaše fizičke GPS koordinate ni na jedan središnji poslužitelj.</li>
+                <li><strong>Zašto nam to treba:</strong> EchoBlink koristi Bluetooth Low Energy (BLE) za otkrivanje korisnika u blizini i potpuno offline prijenos poruka (SOS, letci, megafon upozorenja). Na starijim verzijama Androida (11 i starijim) sustav za to traži da je lokacija uključena.</li>
+                <li><strong>Kako to koristimo:</strong> Kada naiđete na drugog korisnika, aplikacija može spremiti jednu točku vaše lokacije kao mjesto susreta u &bdquo;Povijesti susreta&ldquo;. Lokaciju dohvaća dok je aplikacija otvorena; u pozadini ne pokreće GPS, nego samo koristi svježu lokaciju koju uređaj već ima, ako je operativni sustav dopušta.</li>
+                <li><strong>Pohrana podataka:</strong> Ove točke ostaju <strong>isključivo</strong> na vašem uređaju. Ne šaljemo ih na poslužitelj, ne dijelimo ih i ne pratimo vaše kretanje. Možete ih obrisati u povijesti susreta ili brisanjem aplikacije.</li>
             </ul>
 
             <h3>b) Bluetooth i uređaji u blizini</h3>
@@ -82,10 +82,25 @@
                 <li><strong>Kako to koristimo:</strong> Ovi se podaci pohranjuju lokalno na vašem uređaju i emitiraju se drugim obližnjim EchoBlink korisnicima putem Bluetootha samo kada to izričito dopustite.</li>
             </ul>
 
-            <h3>d) Telemetrijski podaci (Business Pro letci)</h3>
+            <h3>d) Anonimni tehnički podaci (Firebase)</h3>
             <ul>
-                <li><strong>Što je to:</strong> Ako stupite u interakciju s "Business Pro" letkom, aplikacija može anonimno zabilježiti broj pregleda.</li>
-                <li><strong>Kako to koristimo:</strong> Ova minimalna telemetrija (broj pregleda) sinkronizira se s bazom podataka isključivo kako bi se poslovnim korisnicima pružila točna statistika o interakciji s letkom. Nikakvi osobni identifikatori nisu povezani s ovim pregledima.</li>
+                <li><strong>Što šaljemo:</strong> (1) brojač pregleda letaka i Megafon poruka (samo broj, bez osobnih podataka); (2) sigurnosno upozorenje ako se aplikacija pokrene u neovlašteno izmijenjenoj kopiji: model i verzija mobitela, jezik, verzija aplikacije i nasumični identifikator uređaja koji aplikacija sama izračuna (to nije telefonski broj, IMEI ni oglašivački ID); (3) zapis pokušaja pristupa zaštićenim razvojnim funkcijama (identifikator uređaja, vrijeme i je li pokušaj uspio).</li>
+                <li><strong>Kako to koristimo:</strong> Brojači pregleda služe poslovnim korisnicima za statistiku, a sigurnosni zapisi samo za zaštitu aplikacije od zlouporabe. Podaci se pohranjuju u Googleovoj Firebase bazi. Ne koristimo ih za oglase ni za profiliranje.</li>
+            </ul>
+
+            <h3>e) Mikrofon i pozivi</h3>
+            <ul>
+                <li><strong>Kako to koristimo:</strong> EchoBlink pozivi koriste mikrofon samo tijekom poziva. Zvuk se šifrira i šalje izravno između dva mobitela; ne snima se i ne šalje na poslužitelj.</li>
+            </ul>
+
+            <h3>f) Preuzimanje jezičnog modela</h3>
+            <ul>
+                <li><strong>Kako to koristimo:</strong> Za pametno uspoređivanje tekstova aplikacija može s GitHuba preuzeti mali jezični model. Pri tome GitHub, kao i svaki web poslužitelj, vidi IP adresu vašeg mobitela. Mi pritom ne dobivamo nikakve podatke o vama.</li>
+            </ul>
+
+            <h3>g) Karma i datoteka u mapi Dokumenti</h3>
+            <ul>
+                <li><strong>Kako to koristimo:</strong> Bodovi karme (privremeno ograničenje za korisnike koje drugi prijave) spremaju se i u skrivenu datoteku u mapi Dokumenti na vašem mobitelu, kako se ne bi mogli zaobići ponovnom instalacijom. Datoteka sadrži samo identifikator uređaja i bodove.</li>
             </ul>
 
             <h2>2. Pohrana i sigurnost podataka</h2>
@@ -103,7 +118,7 @@
             <p>EchoBlink <strong>nikada neće prikazivati iskakajuće reklame trećih strana</strong>. Vaše korištenje aplikacije nije "roba" koja se prodaje oglasištima.</p>
             <p>Naš model temeljen je na poštenju:</p>
             <ul>
-                <li><strong>Prvih 50 privatnih poruka</strong> u razgovoru je potpuno besplatno &ndash; jer zašto biste platili ako još nemate s kime razgovarati?</li>
+                <li><strong>Privatne poruke</strong> među korisnicima su potpuno besplatne.</li>
                 <li><strong>Megafon emitiranja</strong> dolaze s <strong>15 besplatnih kredita</strong> kako biste mogli isprobati značajku bez obveza.</li>
                 <li>Ako vam aplikacija postane korisna, možete podržati njen daljnji razvoj jednokratnom kupnjom isključivo putem <strong>Google Play</strong> trgovine.</li>
                 <li><strong>SOS alarmi su zauvijek besplatni</strong> za sve korisnike. Hitne situacije nikada neće biti uvjetovane naplatom.</li>
@@ -113,7 +128,7 @@
             <p>Sve financijske transakcije i kupnje unutar aplikacije obrađuju se isključivo putem servisa Google Play Billing. Mi ne prikupljamo, ne pohranjujemo i nemamo pristup podacima o Vašim kreditnim karticama ili bankovnim računima.</p>
 
             <h2>3. Usluge trećih strana</h2>
-            <p>EchoBlink može koristiti usluge trećih strana (poput Google ML Kita za prevođenje na uređaju ili Firebasea za anonimnu telemetriju). Ove usluge imaju svoja vlastita pravila o privatnosti:</p>
+            <p>EchoBlink koristi usluge trećih strana: Google ML Kit (prevođenje na uređaju), Firebase (anonimni tehnički podaci iz točke 1d) i GitHub (preuzimanje jezičnog modela). Ove usluge imaju svoja vlastita pravila o privatnosti:</p>
             <ul>
                 <li><a href="https://policies.google.com/privacy" target="_blank" style="color: #00FFCC;">Googleova pravila o privatnosti</a></li>
             </ul>
@@ -122,13 +137,14 @@
             <p>EchoBlink nije namijenjen osobama mlađima od 18 godina. Ne prikupljamo svjesno osobne podatke od djece i maloljetnika. Ako ste mlađi od 18 godina, molimo da ne koristite ovu aplikaciju.</p>
 
             <h2>4b. Sigurnost djece i CSAM pravila</h2>
-            <p>EchoBlink ima nultu toleranciju prema materijalima koji prikazuju seksualno zlostavljanje djece (CSAM) i bilo kakvom iskorištavanju djece. Korisnici za koje se utvrdi da dijele, promoviraju ili sudjeluju u takvom sadržaju bit će trenutačno i trajno blokirani, a njihovi podaci bit će prijavljeni nadležnim tijelima za provođenje zakona.</p>
+            <p>EchoBlink ima nultu toleranciju prema materijalima koji prikazuju seksualno zlostavljanje djece (CSAM) i bilo kakvom iskorištavanju djece. Takav sadržaj je zabranjen. Korisnike možete blokirati i prijaviti unutar aplikacije, a prijavljeni korisnici dobivaju kaznene bodove koji im privremeno ograničavaju korištenje aplikacije. Kako EchoBlink ne pohranjuje korisničke podatke ni sadržaj na poslužitelju, ne možemo pregledavati sadržaj, ali svaku prijavu o zlostavljanju djece koja stigne do nas prosljeđujemo nadležnim tijelima sukladno zakonu. Kontakt za sigurnost djece: <strong>echoblink.app@gmail.com</strong></p>
+            <p>Zabranjeno je slanje nezakonitog, uznemirujućeg ili uvredljivog sadržaja drugim korisnicima. Tko to čini, može biti blokiran i prijavljen.</p>
 
             <h2>5. Promjene ovih Pravila privatnosti</h2>
             <p>S vremena na vrijeme možemo ažurirati naša Pravila privatnosti. Obavijestit ćemo vas o svim promjenama objavljivanjem novih Pravila privatnosti na ovoj stranici i ažuriranjem "Datuma stupanja na snagu" na vrhu.</p>
 
             <h2>6. Prava na brisanje podataka (Data Deletion)</h2>
-            <p>Budući da EchoBlink pohranjuje Vaše podatke lokalno na Vašem uređaju, deinstalacijom aplikacije automatski brišete sve svoje podatke. Ako ste komunicirali s Business Pro letcima i želite brisanje anonimnih zapisa o pregledima, možete poslati zahtjev na naš mail <strong>echoblink.app@gmail.com</strong> i Vaši će podaci biti obrisani u roku od 30 dana.</p>
+            <p>Budući da EchoBlink pohranjuje Vaše podatke lokalno na Vašem uređaju, deinstalacijom aplikacije automatski brišete sve svoje podatke. Ako želite brisanje anonimnih zapisa o pregledima letaka ili zapisa u Firebaseu povezanih s identifikatorom vašeg uređaja, možete poslati zahtjev na naš mail <strong>echoblink.app@gmail.com</strong> i Vaši će podaci biti obrisani u roku od 30 dana.</p>
 
             <h2>7. Kontaktirajte nas</h2>
             <p>Ako imate bilo kakvih pitanja ili prijedloga u vezi s našim Pravilima privatnosti, slobodno nas kontaktirajte na: <strong>echoblink.app@gmail.com</strong></p>
