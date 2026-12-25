@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoBlink | Security</title>
+    <meta name="description" content="How EchoBlink protects your data, and its honest limits">
+    <link rel="canonical" href="https://echoblink.app/security">
+    <link rel="alternate" hreflang="en" href="https://echoblink.app/security">
+    <link rel="alternate" hreflang="hr" href="https://echoblink.app/security_hr">
+    <link rel="alternate" hreflang="x-default" href="https://echoblink.app/security">
+    <link rel="stylesheet" href="style.css?v=8">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .privacy-container {
+            max-width: 800px;
+            margin: 100px auto 50px auto;
+            padding: 20px;
+            background: #111;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,255,204,0.1);
+        }
+        .privacy-container h1, .privacy-container h2 {
+            color: #00FFCC;
+        }
+        .privacy-container h1 { margin-bottom: 10px; }
+        .privacy-container h2 { margin-top: 30px; margin-bottom: 15px; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        .privacy-container p, .privacy-container li {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .privacy-container ul { margin-left: 20px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGACIJA -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="logo.webp" alt="EchoBlink Logo" class="logo-img">
+                <span class="logo-echo">Echo</span><span class="logo-blink">Blink</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html#kako-radi">How it works?</a></li>
+                <li><a href="index.html#poslovanje">For Business</a></li>
+                <li><a href="index.html#sos">SOS System</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="index.html#waitlist" class="btn btn-primary">Join Waitlist</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECURITY CONTENT -->
+    <section class="privacy-section">
+        <div class="container privacy-container">
+            <h1>Security in EchoBlink</h1>
+            <p><strong>Updated:</strong> December 2026 (version 2.13)</p>
+            <p>This page explains in plain words how EchoBlink protects what you send, and where its limits are. We would rather tell you the limits ourselves than have you find them.</p>
+
+            <h2>What is strongly protected</h2>
+            <ul>
+                <li><strong>Group messages</strong> are encrypted (AES-256) with a key only group members have. Since 2.13 every group message is also digitally signed by its author, so nobody can forge a message in someone else's name.</li>
+                <li><strong>Calls</strong> are encrypted between the two phones, and the audio is never recorded or sent to a server.</li>
+                <li><strong>Every phone-to-phone connection</strong> (new in 2.13) is now wrapped in an encrypted channel with fresh keys each time. This covers direct messages, profiles, contact cards, flyers, megaphone and SOS while they travel between two phones. Anyone listening to the Bluetooth connection sees only scrambled data, and changed or replayed packets are rejected.</li>
+                <li><strong>Who you talk to:</strong> phones prove their identity with a key that never leaves the device. If a contact's key suddenly changes, EchoBlink shows a yellow warning at the top of the chat.</li>
+            </ul>
+
+            <h2>What is public by design</h2>
+            <ul>
+                <li>Flyers, megaphone messages and SOS alerts are meant to reach everyone nearby, and every EchoBlink phone in range receives them and passes them on, so they are not secret. The encrypted channel only protects the connection between two phones from eavesdropping and outside tampering. We do not claim that the sender of such a message is verified.</li>
+            </ul>
+
+            <h2>Honest limits</h2>
+            <ul>
+                <li><strong>First meeting.</strong> The first time two phones meet, EchoBlink cannot know for certain that the other phone is who it claims to be. It remembers the key and warns you if it changes later. A determined attacker who is nearby at that very first meeting could pretend to be someone else.</li>
+                <li><strong>Bluetooth advertisements</strong> (the short "I am here" signal) can be copied or faked by anyone nearby.</li>
+                <li><strong>Direct messages</strong> are protected by the encrypted channel in transit. Inside, older direct-message data still carries an extra, weaker scrambling layer from earlier versions. The channel around it is the real protection.</li>
+                <li><strong>Data on your phone</strong> is kept in the app's private storage, protected by Android, but EchoBlink does not encrypt it separately. Someone with your unlocked phone can read it.</li>
+                <li><strong>No independent audit.</strong> Our security has been reviewed by us and with automated tests, not by an outside security company.</li>
+                <li><strong>Older versions.</strong> Phones with older versions of EchoBlink cannot exchange data with version 2.13 and newer. Please update.</li>
+            </ul>
+
+            <h2>Report a problem</h2>
+            <p>If you find a security problem, please write to us at the contact e-mail in our <a href="privacy.html">Privacy Policy</a>
+                <a href="security.html">Security</a>. We will take it seriously.</p>
+        </div></section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-echo">Echo</span><span class="logo-blink">Blink</span>
+                <p class="copyright">© 2026 EchoBlink. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#kako-radi">About us</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="security.html">Security</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoBlink | Sigurnost</title>
+    <meta name="description" content="EchoBlink Pravila privatnosti">
+    <link rel="canonical" href="https://echoblink.app/security_hr">
+    <link rel="alternate" hreflang="en" href="https://echoblink.app/security">
+    <link rel="alternate" hreflang="hr" href="https://echoblink.app/security_hr">
+    <link rel="alternate" hreflang="x-default" href="https://echoblink.app/security">
+    <link rel="stylesheet" href="style.css?v=8">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        .privacy-container {
+            max-width: 800px;
+            margin: 100px auto 50px auto;
+            padding: 20px;
+            background: #111;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,255,204,0.1);
+        }
+        .privacy-container h1, .privacy-container h2 {
+            color: #00FFCC;
+        }
+        .privacy-container h1 { margin-bottom: 10px; }
+        .privacy-container h2 { margin-top: 30px; margin-bottom: 15px; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        .privacy-container p, .privacy-container li {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .privacy-container ul { margin-left: 20px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGACIJA -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="hr.html" class="logo">
+                <img src="logo.webp" alt="EchoBlink Logo" class="logo-img">
+                <span class="logo-echo">Echo</span><span class="logo-blink">Blink</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="hr.html#kako-radi">Kako radi?</a></li>
+                <li><a href="hr.html#poslovanje">Za Posao</a></li>
+                <li><a href="hr.html#sos">SOS Sustav</a></li>
+            </ul>
+            <div class="nav-right">
+                <a href="hr.html#waitlist" class="btn btn-primary">Pridruži se listi</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECURITY CONTENT -->
+    <section class="privacy-section">
+        <div class="container privacy-container">
+            <h1>Sigurnost u EchoBlinku</h1>
+            <p><strong>Ažurirano:</strong> prosinac 2026. (verzija 2.13)</p>
+            <p>Ova stranica jednostavnim riječima objašnjava kako EchoBlink štiti ono što šaljete i gdje su mu granice. Radije granice kažemo sami nego da ih vi otkrijete.</p>
+
+            <h2>Što je jako zaštićeno</h2>
+            <ul>
+                <li><strong>Poruke u grupi</strong> šifrirane su (AES-256) ključem koji imaju samo članovi grupe. Od 2.13 svaku grupnu poruku autor i digitalno potpisuje, pa nitko ne može krivotvoriti poruku u tuđe ime.</li>
+                <li><strong>Pozivi</strong> su šifrirani između dva mobitela, a zvuk se nikad ne snima niti šalje na poslužitelj.</li>
+                <li><strong>Svaka veza između dva mobitela</strong> (novo u 2.13) sada je umotana u šifrirani kanal sa svježim ključevima svaki put. To pokriva izravne poruke, profile, vizitke, letke, megafon i SOS dok putuju između dva mobitela. Tko prisluškuje Bluetooth vidi samo nečitljive podatke, a izmijenjeni ili ponovljeni paketi se odbacuju.</li>
+                <li><strong>S kim razgovarate:</strong> mobiteli dokazuju identitet ključem koji nikad ne napušta uređaj. Ako se ključ kontakta iznenada promijeni, EchoBlink pokazuje žuto upozorenje na vrhu razgovora.</li>
+            </ul>
+
+            <h2>Što je javno po dizajnu</h2>
+            <ul>
+                <li>Letci, poruke megafona i SOS alarmi namijenjeni su svima u blizini: svaki EchoBlink mobitel u dometu ih prima i prenosi dalje, pa nisu tajni. Šifrirani kanal štiti samo samu vezu između dva mobitela od prisluškivanja i izmjene izvana. Ne tvrdimo da je pošiljatelj takve poruke potvrđen.</li>
+            </ul>
+
+            <h2>Poštene granice</h2>
+            <ul>
+                <li><strong>Prvi susret.</strong> Kad se dva mobitela prvi put sretnu, EchoBlink ne može sa sigurnošću znati da je drugi mobitel doista onaj za kojeg se predstavlja. Pamti ključ i upozorava ako se kasnije promijeni. Odlučan napadač koji je u blizini baš pri tom prvom susretu mogao bi se predstaviti kao netko drugi.</li>
+                <li><strong>Bluetooth oglasi</strong> (kratki signal „ovdje sam”) mogu se kopirati ili lažirati kad je netko u blizini.</li>
+                <li><strong>Izravne poruke</strong> su u prijenosu zaštićene šifriranim kanalom. Unutar njega stariji podaci izravnih poruka još nose dodatni, slabiji sloj miješanja iz ranijih verzija. Prava zaštita je kanal oko njega.</li>
+                <li><strong>Podaci na vašem mobitelu</strong> čuvaju se u privatnoj pohrani aplikacije koju štiti Android, ali ih EchoBlink dodatno ne šifrira. Tko ima vaš otključani mobitel, može ih pročitati.</li>
+                <li><strong>Nema neovisne provjere.</strong> Sigurnost smo pregledali sami i automatskim testovima, a ne vanjska sigurnosna tvrtka.</li>
+                <li><strong>Starije verzije.</strong> Mobiteli sa starijim verzijama EchoBlinka ne mogu razmjenjivati podatke s verzijom 2.13 i novijima. Molimo ažurirajte.</li>
+            </ul>
+
+            <h2>Prijavite problem</h2>
+            <p>Ako nađete sigurnosni problem, pišite nam na kontakt e-mail naveden u <a href="privacy_hr.html">politici privatnosti</a>. Shvatit ćemo to ozbiljno.</p>
+        </div></section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-echo">Echo</span><span class="logo-blink">Blink</span>
+                <p class="copyright">© 2026 EchoBlink. Sva prava pridržana.</p>
+            </div>
+            <div class="footer-links">
+                <a href="hr.html#kako-radi">O nama</a>
+                <a href="privacy_hr.html">Privatnost</a>
+                <a href="security_hr.html">Sigurnost</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
